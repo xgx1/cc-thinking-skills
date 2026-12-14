@@ -1,7 +1,6 @@
 ---
 name: thinking-pre-mortem
 description: Before committing to a plan or launch, assume it already failed and reason backward through concrete causes — convert failure paths into mitigations, gates, and stop checks.
-disable-model-invocation: true
 ---
 
 # Pre-Mortem Analysis

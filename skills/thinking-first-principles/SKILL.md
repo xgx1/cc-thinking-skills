@@ -1,7 +1,6 @@
 ---
 name: thinking-first-principles
 description: When a constraint is treated as fixed, separate physics from convention, keep only independently supported primitives, and rebuild the simplest solution that satisfies real constraints.
-disable-model-invocation: true
 ---
 
 # First Principles

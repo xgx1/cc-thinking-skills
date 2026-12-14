@@ -1,7 +1,6 @@
 ---
 name: thinking-second-order
 description: When a change has effects past the immediate fix—incentives, scale, feedback—trace consequence chains with timing and probability before committing.
-disable-model-invocation: true
 ---
 
 # Second-Order Consequence Chains
